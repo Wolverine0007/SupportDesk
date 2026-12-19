@@ -350,21 +350,7 @@ npm run lint
 
 ---
 
-## K. Screenshots and Demonstration
 
-Screenshots have not been captured yet. Add genuine screenshots to `docs/screenshots/` and link them below:
-
-| Screen | File (Pending) |
-| --- | --- |
-| Login Page | `docs/screenshots/login.png` — _Pending_ |
-| Registration Page | `docs/screenshots/register.png` — _Pending_ |
-| User Dashboard | `docs/screenshots/user-dashboard.png` — _Pending_ |
-| Create Ticket Page | `docs/screenshots/create-ticket.png` — _Pending_ |
-| Ticket Details & Comments | `docs/screenshots/ticket-details.png` — _Pending_ |
-| Admin Dashboard | `docs/screenshots/admin-dashboard.png` — _Pending_ |
-| Admin Ticket Management | `docs/screenshots/admin-ticket-management.png` — _Pending_ |
-
----
 
 ## L. Deployment
 
